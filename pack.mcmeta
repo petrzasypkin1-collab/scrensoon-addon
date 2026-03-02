@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "prof",
+        "pack_format": 15,
+        "description": "mod added new abbilettes ",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}

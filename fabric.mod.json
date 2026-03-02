@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "scrensoon"
+    ],
+    "environment": "*",
+    "id": "prof",
+    "version": "1.0.0",
+    "name": "asasdad",
+    "description": "mod added new abbilettes ",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}
